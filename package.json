@@ -1,0 +1,12 @@
+{
+  "name": "3w-community",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "install:all": "npm ci --prefix backend && npm ci --prefix frontend",
+    "build": "npm run build --prefix frontend",
+    "test": "npm test --prefix backend && npm test --prefix frontend"
+  },
+  "engines": { "node": ">=22" }
+}
